@@ -1,0 +1,51 @@
+h1{
+    background-color: gold;
+    color: black;
+    text-align: center;
+}
+
+.imagem-poo {
+    display: flex;
+    justify-content: center;
+    
+}
+
+p{
+    font-size: 30px;
+    text-indent: 4em;
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+
+}
+ul{
+    
+    list-style-type: none; /* remove os marcadores do menu*/
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    justify-content: center;
+    align-items: center;
+}
+
+li{
+    float: left; /*serve para virar o texto do menu horizontalmente*/
+    
+}
+
+li a{
+    
+    display: block;
+    color: rebeccapurple;
+    text-align: center;
+    padding: 14px 20px; /*espacamento interno do menu*/
+    text-decoration: none;
+    
+}
+
+li a:hover{ /*sombreamento para utilizar no menu*/
+ background-color: pink;
+
+}

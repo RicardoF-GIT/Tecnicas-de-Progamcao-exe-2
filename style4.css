@@ -1,0 +1,40 @@
+
+ul{
+    list-style-type: none;
+    margin: 0 ;
+    padding: 0;
+    overflow: hidden;
+
+    
+}
+ li{
+    float: left;
+ }
+.menu-4{
+    display: flex;
+    justify-content: center;
+}
+ li a{
+    
+    display: block;
+    color: rebeccapurple;
+    text-align: center;
+    padding: 14px 20px; /*espacamento interno do menu*/
+    text-decoration: none;
+    
+}
+
+li a:hover{
+    background-color: rgb(134, 185, 228);
+}
+
+.container-python{
+    display: flex;
+    justify-content: center;
+}
+
+h1{
+    text-align: center;
+    background-color: rgb(130, 224, 59);
+    color: rgb(9, 3, 177);
+}

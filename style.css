@@ -1,0 +1,57 @@
+h1{
+    color: blue; 
+    background-color: greenyellow;
+    text-align: center;
+    font-size: 35px;
+
+}
+img{
+
+
+    text-align: center
+}
+p{
+
+    font-size: 30px; /*tamanho de fonte do texto*/
+    text-indent: 4em; /*identacão de texto*/
+}
+
+.container{ /*Para chamar uma classe devemos utilizar o "." antes do nome do container*/
+
+    text-align: center;
+}
+ 
+.menu{
+    display: flex;
+   justify-content: center;
+}
+
+ul{
+    text-align: center;
+    list-style-type: none; /* remove os marcadores do menu*/
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    justify-content: center;
+    align-items: center;
+}
+
+li{
+    float: left; /*serve para virar o texto do menu horizontalmente*/
+    
+}
+
+li a{
+    
+    display: block;
+    color: rebeccapurple;
+    text-align: center;
+    padding: 14px 20px; /*espacamento interno do menu*/
+    text-decoration: none;
+    
+}
+
+li a:hover{ /*sombreamento para utilizar no menu*/
+ background-color: pink;
+
+}
